@@ -114,4 +114,5 @@ if (logoutBtn) {
     localStorage.removeItem("userData"); // Remove user data
     window.location.href = "login.html"; // redirect to login
   });
+
 }
